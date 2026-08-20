@@ -1,41 +1,31 @@
-# Neena's Wear 👗✨
+# Neena's Wear — Multi-Page 3D Fashion Website
 
-**Style Speaks You.**
+A frontend-only, multi-page fashion showcase for Neena's Wear.
 
-Neena's Wear is a modern women's fashion website showcasing elegant dresses with a premium design, smooth animations, and interactive product sections.
+## Pages
+- `index.html` — Home / hero / featured pieces
+- `dresses.html` — Full catalog with filters
+- `new-arrivals.html` — New arrivals
+- `about.html` — Brand story
+- `contact.html` — Contact + Instagram ordering
 
-## ✨ Features
+## Assets
+All product photos from the supplied fashion-product archive are used in `assets/`.
+The supplied Neena's Wear logo is also included.
 
-* Responsive design
-* 3D-style animations
-* Fashion product showcase
-* Interactive product cards
-* New arrivals section
-* Shopping cart
-* Instagram checkout
-* Modern UI/UX
+## Features
+- Responsive multi-page navigation
+- 3D product card tilt using Vanilla Tilt
+- Product quick-view modal
+- Persistent cart using localStorage
+- Checkout CTA to the existing Neena's Wear Instagram profile
+- Real supplied product photography
+- Premium cream / blush / gold visual system
+- No backend required
 
-## 🛠️ Built With
+## Run
+Open `index.html` in a browser, or deploy the folder to Netlify/Vercel/GitHub Pages.
 
-* HTML5
-* CSS3
-* JavaScript
-
-## 📁 Pages
-
-* Home
-* Dresses
-* New Arrivals
-* About
-* Contact
-
-## 🚀 Getting Started
-
-1. Download or clone the repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
-
-## 👩‍💻 Project
-
-A frontend fashion website created for portfolio and e-commerce showcase purposes.
-
+## Instagram
+The checkout/contact buttons use the Instagram profile already present in the original website:
+https://www.instagram.com/neenaaz_collection6678/
